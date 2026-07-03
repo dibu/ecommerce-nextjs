@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "A role-based ecommerce application built with Next.js and Tailwind CSS",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
